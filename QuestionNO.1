@@ -1,0 +1,9 @@
+SELECT *
+FROM tbl_happiness
+ORDER BY
+    CASE
+        WHEN country = 'India' THEN 1
+        WHEN country = 'Sri Lanka' THEN 2
+        ELSE 3
+    END,
+    rankings;
