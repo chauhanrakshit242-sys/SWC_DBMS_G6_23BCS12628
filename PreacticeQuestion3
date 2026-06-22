@@ -1,0 +1,2 @@
+SELECT SUBSTRING_INDEX(book_code, '-', -1) AS book_title
+FROM Books;
