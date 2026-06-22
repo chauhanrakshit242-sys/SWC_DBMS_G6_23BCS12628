@@ -1,0 +1,3 @@
+select eid , dept,
+max(scores) over(partition by dept order by  dept) as value
+from  Employeess;
